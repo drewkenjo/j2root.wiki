@@ -10,8 +10,23 @@ def h2 = new H2F("h2","title h2",100,-3,3,100,0,10)
 def gr = new GraphErrors("gr")
 
 def ff = new ROOTFile('test0.root')
-ff.writeDataSet(h1)
-ff.writeDataSet(h2)
-ff.writeDataSet(gr)
+ff.addDataSet(h1)
+ff.addDataSet(h2)
+ff.addDataSet(gr)
+ff.close()
+```
+### How to make subdirectories in ROOT file
+```groovy
+import org.jlab.jroot.ROOTFile
+import org.jlab.groot.data.H1F
+
+def h1 = new H1F("h1","title h1",100,-3,3)
+
+def ff = new ROOTFile('test0.root')
+ff.mkdir("root")
+ff.cd("root")
+ff.mkdir("xyz")
+ff.cd("root")
+ff.addDataSet(h1)
 ff.close()
 ```
