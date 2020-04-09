@@ -30,7 +30,7 @@ def ff = new ROOTFile('test0.root')
 ff.mkdir("root")
 ff.cd("root")
 ff.mkdir("xyz")
-ff.cd("root")
+ff.cd("xyz")
 ff.addDataSet(h1)
 ff.close()
 ```
