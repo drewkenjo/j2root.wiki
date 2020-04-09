@@ -1,4 +1,4 @@
-###How to save TNtuple from Java/Groovy to ROOT file:
+### How to save TNtuple from Java/Groovy to ROOT file:
 
 ```groovy
 import org.jlab.jroot.ROOTFile
