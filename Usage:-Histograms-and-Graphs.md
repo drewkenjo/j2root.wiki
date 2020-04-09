@@ -33,3 +33,5 @@ ff.cd("/root/xyz")
 ff.addDataSet(h1)
 ff.close()
 ```
+
+![](https://github.com/drewkenjo/j2root/blob/wiki/images/rootfile1.png)
