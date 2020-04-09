@@ -13,4 +13,4 @@ mvn package
 4. Set environment variables:
   * `source setup.sh` in bash
   * `source setup.csh` in csh
-5. `run-groovy root.groovy`
+5. Test installation by running `run-groovy root.groovy`, it should create `test.root` file in your current directory
