@@ -27,10 +27,8 @@ import org.jlab.groot.data.H1F
 def h1 = new H1F("h1","title h1",100,-3,3)
 
 def ff = new ROOTFile('test0.root')
-ff.mkdir("root")
-ff.cd("root")
-ff.mkdir("xyz")
-ff.cd("xyz")
+ff.mkdir("/root/xyz")
+ff.cd("/root/xyz")
 ff.addDataSet(h1)
 ff.close()
 ```
