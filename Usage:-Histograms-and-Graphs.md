@@ -35,3 +35,17 @@ ff.close()
 ```
 
 ![](https://github.com/drewkenjo/j2root/blob/wiki/images/rootfile1.png)
+
+### How to specify subdirectories using object's name
+```groovy
+import org.jlab.jroot.ROOTFile
+import org.jlab.groot.data.H1F
+
+def h1 = new H1F("/root/test/h1","title h1",100,-3,3)
+
+def ff = new ROOTFile('test0.root')
+ff.addDataSet(h1)
+ff.close()
+```
+
+![](https://github.com/drewkenjo/j2root/blob/wiki/images/rootfile2.png)
