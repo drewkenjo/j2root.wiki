@@ -16,6 +16,7 @@ ff.addDataSet(h2)
 ff.addDataSet(gr)
 ff.close()
 ```
+The resulting file contains h1,h2 and gr objects
 ![](https://github.com/drewkenjo/j2root/blob/wiki/images/rootfile0.png)
 
 ### How to make subdirectories in ROOT file
