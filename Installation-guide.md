@@ -1,4 +1,4 @@
-My j2root library is installed and available on farms, just `source /work/clas12/kenjo/j2root/j2root.csh` on farm, and this library should be ready for use.
+My j2root library is installed and available on farms, just execute `source /work/clas12/kenjo/j2root/j2root.csh` on farm, and this library should be ready for use.
 
 If you want to install on your personal computer, follow these steps:
 1. You need ROOT installed on your computer, and `root-config` location should be in your PATH environment variable. You can check it by running `root-config` in your command line
