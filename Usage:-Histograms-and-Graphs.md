@@ -8,6 +8,7 @@ import org.jlab.groot.data.GraphErrors
 def h1 = new H1F("h1","title h1",100,-3,3)
 def h2 = new H2F("h2","title h2",100,-3,3,100,0,10)
 def gr = new GraphErrors("gr")
+// Fill the objects above
 
 def ff = new ROOTFile('test0.root')
 ff.addDataSet(h1)
