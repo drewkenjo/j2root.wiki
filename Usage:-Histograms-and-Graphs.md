@@ -16,6 +16,8 @@ ff.addDataSet(h2)
 ff.addDataSet(gr)
 ff.close()
 ```
+![](https://github.com/drewkenjo/j2root/blob/wiki/images/rootfile0.png)
+
 ### How to make subdirectories in ROOT file
 ```groovy
 import org.jlab.jroot.ROOTFile
