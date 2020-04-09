@@ -17,7 +17,7 @@ ff.addDataSet(gr)
 ff.close()
 ```
 The resulting ROOT file contains `h1`, `h2` and `gr` objects
-![](https://github.com/drewkenjo/j2root/blob/wiki/images/rootfile0.png|width=300)
+![](https://github.com/drewkenjo/j2root/blob/wiki/images/rootfile0.png|width=60)
 
 ### How to make subdirectories in ROOT file
 ```groovy
